@@ -1,0 +1,7 @@
+# Projeto Integrador - CAGED Goiás
+streamlit==1.28.0
+pandas==2.0.3
+plotly==5.17.0
+numpy==1.24.3
+basedosdados>=2.0
+pyarrow>=12.0
