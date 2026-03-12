@@ -1,0 +1,10 @@
+# Mercado Goiano Analytics - Cores PUC Católica (azul bebê, amarelo, vermelho)
+[theme]
+primaryColor = "#7EB8DA"
+backgroundColor = "#F5F9FC"
+secondaryBackgroundColor = "#E8F0F8"
+textColor = "#1a1a1a"
+font = "sans serif"
+
+[server]
+headless = true

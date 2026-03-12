@@ -1,0 +1,1 @@
+# Mercado Goiano Analytics - API
